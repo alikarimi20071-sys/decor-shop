@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg height="800px" width="800px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+	 viewBox="0 0 512 512" xml:space="preserve">
+<circle style="fill:#7DD2F0;" cx="256" cy="256" r="256"/>
+<path style="fill:#64B9DC;" d="M361.931,476.69c-141.385,0-256-114.615-256-256c0-93.099,49.707-174.574,124.019-219.378
+	C100.801,14.365,0,123.409,0,256c0,141.385,114.615,256,256,256c48.286,0,93.439-13.385,131.981-36.622
+	C379.415,476.244,370.726,476.69,361.931,476.69z"/>
+<g>
+	<circle style="fill:#4C5465;" cx="256" cy="256" r="26.483"/>
+	<ellipse style="fill:#4C5465;" cx="211.862" cy="101.517" rx="26.483" ry="22.069"/>
+	<ellipse style="fill:#4C5465;" cx="300.138" cy="101.517" rx="26.483" ry="22.069"/>
+</g>
+</svg>
