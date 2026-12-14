@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-clay text-ink; font-family: ui-sans-serif, system-ui, sans-serif; }

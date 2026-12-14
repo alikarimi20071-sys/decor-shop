@@ -1,0 +1,12 @@
+{
+  "name": "decor-shop",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=13" },
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "cd client && npm install && npm run build",
+    "dev:client": "cd client && npm run dev"
+  },
+  "dependencies": { "express": "4.17.3" }
+}

@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+
+# Customer orders (personal data) - never commit
+server/orders.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+node_modules
+dist
+.env
+server/data
+*.db
+*.db-shm
+*.db-wal
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+**/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database
+server/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Other
+.DS_Store
+coverage/
